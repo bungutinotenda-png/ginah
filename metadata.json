@@ -1,0 +1,6 @@
+{
+  "name": "Welcome Back Home My Love",
+  "description": "A magical, romantic 'Welcome Back Home' digital greeting card for Sinikiwe Ginah (Doc bae) featuring floating interactive balloons, virtual hugs, sweet music, memories lane, and customized welcome messages under God's grace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
